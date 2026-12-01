@@ -4,12 +4,33 @@
 
 # Digital Twin Security
 
-Digital Twin Security red teams robots and autonomous vehicles in simulation. It puts a system through hard situations many times over and reports how it fails, before the real world finds out.
+Digital Twin Security is a robotics safety testing company. It stress tests and red teams robots and other physical AI in simulation, autonomous vehicles among them: it puts a system through hard situations many times over and reports how it fails, before the real world finds out.
 
 Digital Twin Security LLC makes simulation testing software for teams that build robots and autonomous vehicles. A team's system is run through ordinary situations many times in simulation, and every failure comes back with its likely cause and the exact run to replay.
 
 - Website: https://digitaltwinsecurity.ai
+- Robotics Safety Index: https://digitaltwinsecurity.ai/robotics-safety-index/
 - Research: https://digitaltwinsecurity.ai/research/
+
+## Robotics Safety Index
+
+The [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) is an independent benchmark of publicly available robot controllers. Each one runs the same fixed tests in simulation, and the table is updated when a new controller is published. Last updated 1 December 2026.
+
+Humanoid walking controllers, walking test set 1.0 (Unitree G1 in simulation, 900 runs a controller over nine tests: one ordinary errand, then the errand with ordinary things added, then with the same things made harder; the score is the share of runs passed, out of 100):
+
+1. rl_sar locomotion, community (RoboMimic Deploy, shipped with rl_sar): 70.7
+2. Unitree RL Gym, Unitree: 63.6
+3. CMU decoupled locomotion, Carnegie Mellon, LeCAR Lab: 51.2
+4. holosoma PPO, Amazon FAR: 43.4
+5. Unitree RL Lab, Unitree: 39.0
+6. holosoma FastSAC, Amazon FAR: 35.4
+7. MuJoCo Playground, Google DeepMind: 1.8
+
+These are the policy files their makers published, run on an open model of the G1 in MuJoCo. None is the controller Unitree ships, and the makers took no part.
+
+<a href="https://digitaltwinsecurity.ai/robotics-safety-index/"><img src="assets/robotics-safety-index.png" alt="Chart of the scores in the DTS Robotics Safety Index" width="820"></a>
+
+[See the index, its method and its files](https://digitaltwinsecurity.ai/robotics-safety-index/)
 
 ## How a test works
 
@@ -28,6 +49,14 @@ Digital Twin Security LLC makes simulation testing software for teams that build
 ## Research
 
 We publish studies from our own simulated runs. Each one gives its method and every number it rests on.
+
+### [Seven open walking controllers for the Unitree G1 on one ordinary errand](https://digitaltwinsecurity.ai/research/walking-controllers-on-an-errand/)
+
+We walked the same simulated Unitree G1 under seven published walking controllers through one ordinary errand, with nothing added and then with one to four ordinary things added, 100 runs a test. rl_sar locomotion passed all 500 of its runs and Unitree RL Gym all but one. Three controllers passed the plain errand and then fell from above 75% of runs passed with one thing added to 20% or less with four, and MuJoCo Playground failed the plain errand in nearly every run. With the same things made harder, no controller passed every run of a test, and none passed a run with all four hard things at once.
+
+<a href="https://digitaltwinsecurity.ai/research/walking-controllers-on-an-errand/"><img src="assets/walking-controllers-on-an-errand.png" alt="Chart from the study: Seven open walking controllers for the Unitree G1 on one ordinary errand" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/walking-controllers-on-an-errand/)
 
 ### [Three open walking controllers for the Unitree G1 on the same 26 balance tests](https://digitaltwinsecurity.ai/research/walking-controllers-compared/)
 
