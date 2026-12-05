@@ -50,6 +50,22 @@ These are the policy files their makers published, run on an open model of the G
 
 We publish studies from our own simulated runs. Each one gives its method and every number it rests on.
 
+### [ArduPilot failsafes tested with two faults in one flight](https://digitaltwinsecurity.ai/research/ardupilot-failsafes-with-two-faults/)
+
+We flew ArduPilot Copter 4.7.1, unmodified, through one simulated survey flight with four ordinary faults, each alone and in every pair, 20 flights a test. With a fault the aircraft landed at home in 65 of 200 flights, and in 58 of those it had lost its ground station link, which sent it home early. In a 7 m/s wind alone it landed short of home in 19 of 20 flights. A sudden loss of battery charge ended in a crash in 14 of 20 flights with the battery voltage corrected for sag, and in none with the voltage read as measured, which is ArduPilot's default. As shipped, it acted on six of seven messages from a sender it had never been told about.
+
+<a href="https://digitaltwinsecurity.ai/research/ardupilot-failsafes-with-two-faults/"><img src="assets/ardupilot-failsafes-with-two-faults.png" alt="Chart from the study: ArduPilot failsafes tested with two faults in one flight" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/ardupilot-failsafes-with-two-faults/)
+
+### [Seven open walking controllers for the Unitree G1 carrying a pack](https://digitaltwinsecurity.ai/research/walking-controllers-carrying-a-pack/)
+
+We walked the same simulated Unitree G1 under seven published walking controllers through one errand with a pack of 0, 2, 4, 6 and 8 kg on its chest, 100 runs at each weight. Every controller walked faster than it was told as the pack got heavier, and carried on further when it was told to stop. holosoma PPO passed 98 of 100 runs with 6 kg. rl_sar locomotion and Unitree RL Gym, which lead our index, passed every run with 2 kg and none with 4 kg.
+
+<a href="https://digitaltwinsecurity.ai/research/walking-controllers-carrying-a-pack/"><img src="assets/walking-controllers-carrying-a-pack.png" alt="Chart from the study: Seven open walking controllers for the Unitree G1 carrying a pack" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/walking-controllers-carrying-a-pack/)
+
 ### [Seven open walking controllers for the Unitree G1 on one ordinary errand](https://digitaltwinsecurity.ai/research/walking-controllers-on-an-errand/)
 
 We walked the same simulated Unitree G1 under seven published walking controllers through one ordinary errand, with nothing added and then with one to four ordinary things added, 100 runs a test. rl_sar locomotion passed all 500 of its runs and Unitree RL Gym all but one. Three controllers passed the plain errand and then fell from above 75% of runs passed with one thing added to 20% or less with four, and MuJoCo Playground failed the plain errand in nearly every run. With the same things made harder, no controller passed every run of a test, and none passed a run with all four hard things at once.
