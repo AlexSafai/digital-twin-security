@@ -50,6 +50,14 @@ These are the policy files their makers published, run on an open model of the G
 
 We publish studies from our own simulated runs. Each one gives its method and every number it rests on.
 
+### [ArduPilot and PX4 flown through the same faults](https://digitaltwinsecurity.ai/research/ardupilot-and-px4-same-faults/)
+
+We flew ArduPilot Copter 4.7.1 and PX4 1.18.0 on one simulated quadcopter through the same survey with four ordinary faults, each alone and in every pair, 20 flights a test. With a fault ArduPilot landed at home in 65 of 200 flights and PX4 in 128 of 200, and each part of that gap moved when one value was changed. In a 7 m/s wind PX4 landed at home in all 20 flights and ArduPilot in 1. With the lean limits exchanged, ArduPilot at PX4's 45° landed at home in all 20 and PX4 at ArduPilot's 30° in none. After a sudden loss of battery charge each landed at home in all 20 flights with the battery reading it ships with, and in fewer with the more exact reading we had chosen. When a lost satellite fix came back during the landing it had caused, PX4 flew on and ArduPilot finished the landing.
+
+<a href="https://digitaltwinsecurity.ai/research/ardupilot-and-px4-same-faults/"><img src="assets/ardupilot-and-px4-same-faults.png" alt="Chart from the study: ArduPilot and PX4 flown through the same faults" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/ardupilot-and-px4-same-faults/)
+
 ### [ArduPilot failsafes tested with two faults in one flight](https://digitaltwinsecurity.ai/research/ardupilot-failsafes-with-two-faults/)
 
 We flew ArduPilot Copter 4.7.1, unmodified, through one simulated survey flight with four ordinary faults, each alone and in every pair, 20 flights a test. With a fault the aircraft landed at home in 65 of 200 flights, and in 58 of those it had lost its ground station link, which sent it home early. In a 7 m/s wind alone it landed short of home in 19 of 20 flights. A sudden loss of battery charge ended in a crash in 14 of 20 flights with the battery voltage corrected for sag, and in none with the voltage read as measured, which is ArduPilot's default. As shipped, it acted on six of seven messages from a sender it had never been told about.
