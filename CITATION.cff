@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: To cite these results, please cite the DTS Robotics Safety Index.
+title: DTS Robotics Safety Index
+type: dataset
+authors:
+  - name: Digital Twin Security Team
+url: https://digitaltwinsecurity.ai/robotics-safety-index/
+date-released: 2026-12-01

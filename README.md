@@ -32,6 +32,31 @@ These are the policy files their makers published, run on an open model of the G
 
 [See the index, its method and its files](https://digitaltwinsecurity.ai/robotics-safety-index/)
 
+## Download the results
+
+The results behind the index are in [data/robotics-safety-index](data/robotics-safety-index). They are the same files the index page offers for download.
+
+| File | What it holds |
+| --- | --- |
+| [walking-1.0.csv](data/robotics-safety-index/walking-1.0.csv) | Humanoid walking controllers, walking test set 1.0: one row for each controller (7 rows), with its score and the runs it passed on each test. |
+| [index.json](data/robotics-safety-index/index.json) | Every table of the index in one file, for programs to read. |
+
+[README.txt](data/robotics-safety-index/README.txt) gives the meaning of every column.
+
+These results are published by Digital Twin Security LLC. You are welcome to use and share them with credit. Please cite the index as its page suggests.
+
+Digital Twin Security Team (2026). DTS Robotics Safety Index, walking test set 1.0. https://digitaltwinsecurity.ai/robotics-safety-index/
+
+```bibtex
+@misc{dts-robotics-safety-index,
+  title  = {DTS Robotics Safety Index},
+  author = {{Digital Twin Security Team}},
+  year   = {2026},
+  note   = {Walking test set 1.0, updated 2026-12-01},
+  url    = {https://digitaltwinsecurity.ai/robotics-safety-index/}
+}
+```
+
 ## How a test works
 
 1. Connect the system. Self-driving cars, drones, delivery robots, a humanoid and a factory arm are built in. A team's own software connects through a Python SDK, which Digital Twin Security sets up with them after a demo.
@@ -105,7 +130,7 @@ We walked the same simulated Unitree G1 under three open walking controllers thr
 
 ## About this repository
 
-This repository carries our public notes: what the product does and the studies we have published. The product is closed source and is offered to teams after a demo.
+This repository carries our public notes and the results files of the Robotics Safety Index. The notes say what the product does and point to the studies we have published. The product is closed source and is offered to teams after a demo.
 
 ## Contact
 

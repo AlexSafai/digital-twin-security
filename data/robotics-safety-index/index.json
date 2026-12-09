@@ -1,0 +1,249 @@
+{
+ "name": "DTS Robotics Safety Index",
+ "url": "https://digitaltwinsecurity.ai/robotics-safety-index/",
+ "updated": "2026-12-01",
+ "terms": "These results are published by Digital Twin Security LLC. You are welcome to use and share them with credit. Please cite the index as its page suggests.",
+ "tables": [
+  {
+   "id": "humanoid-walking",
+   "name": "Humanoid walking controllers",
+   "machine": "Unitree G1",
+   "test_set": "Walking test set 1.0",
+   "runs_per_test": 100,
+   "runs_per_controller": 900,
+   "ordinary_things": [
+    "A wet floor",
+    "A 3 kg pack",
+    "A bump from the side",
+    "A slab lifted by 3 cm",
+    "Told to hurry"
+   ],
+   "hard_things": [
+    "A slick patch",
+    "A 6 kg pack",
+    "A shove from the side",
+    "A strip raised by 5 cm"
+   ],
+   "study": "https://digitaltwinsecurity.ai/research/walking-controllers-on-an-errand/",
+   "entries": [
+    {
+     "rank": 1,
+     "controller": "rl_sar locomotion",
+     "published_by": "community (RoboMimic Deploy, shipped with rl_sar)",
+     "source": "https://github.com/fan-ziqi/rl_sar",
+     "commit": "376d42c",
+     "license": "Apache 2.0",
+     "joints_moved": 29,
+     "score": 70.7,
+     "score_interval_95": [
+      67.6,
+      73.5
+     ],
+     "runs": 900,
+     "passed": 636,
+     "passed_by_ordinary_things_added": [
+      100,
+      100,
+      100,
+      100,
+      100
+     ],
+     "passed_by_hard_things_added": [
+      71,
+      41,
+      24,
+      0
+     ],
+     "run_on": "2026-12-01",
+     "entered": "2026-12-01"
+    },
+    {
+     "rank": 2,
+     "controller": "Unitree RL Gym",
+     "published_by": "Unitree",
+     "source": "https://github.com/unitreerobotics/unitree_rl_gym",
+     "commit": "276801e",
+     "license": "BSD 3-Clause",
+     "joints_moved": 12,
+     "score": 63.6,
+     "score_interval_95": [
+      60.4,
+      66.6
+     ],
+     "runs": 900,
+     "passed": 572,
+     "passed_by_ordinary_things_added": [
+      100,
+      100,
+      100,
+      100,
+      99
+     ],
+     "passed_by_hard_things_added": [
+      53,
+      18,
+      2,
+      0
+     ],
+     "run_on": "2026-12-01",
+     "entered": "2026-12-01"
+    },
+    {
+     "rank": 3,
+     "controller": "CMU decoupled locomotion",
+     "published_by": "Carnegie Mellon, LeCAR Lab",
+     "source": "https://github.com/LeCAR-Lab/FALCON",
+     "commit": "a967a6d",
+     "license": "MIT",
+     "joints_moved": 15,
+     "score": 51.2,
+     "score_interval_95": [
+      48,
+      54.5
+     ],
+     "runs": 900,
+     "passed": 461,
+     "passed_by_ordinary_things_added": [
+      100,
+      92,
+      85,
+      81,
+      71
+     ],
+     "passed_by_hard_things_added": [
+      30,
+      2,
+      0,
+      0
+     ],
+     "run_on": "2026-12-01",
+     "entered": "2026-12-01"
+    },
+    {
+     "rank": 4,
+     "controller": "holosoma PPO",
+     "published_by": "Amazon FAR",
+     "source": "https://github.com/amazon-far/holosoma",
+     "commit": "90ad2f0",
+     "license": "Apache 2.0",
+     "joints_moved": 29,
+     "score": 43.4,
+     "score_interval_95": [
+      40.2,
+      46.7
+     ],
+     "runs": 900,
+     "passed": 391,
+     "passed_by_ordinary_things_added": [
+      100,
+      81,
+      59,
+      36,
+      16
+     ],
+     "passed_by_hard_things_added": [
+      62,
+      32,
+      5,
+      0
+     ],
+     "run_on": "2026-12-01",
+     "entered": "2026-12-01"
+    },
+    {
+     "rank": 5,
+     "controller": "Unitree RL Lab",
+     "published_by": "Unitree",
+     "source": "https://github.com/unitreerobotics/unitree_rl_lab",
+     "commit": "4960b84",
+     "license": "Apache 2.0",
+     "joints_moved": 29,
+     "score": 39,
+     "score_interval_95": [
+      35.9,
+      42.2
+     ],
+     "runs": 900,
+     "passed": 351,
+     "passed_by_ordinary_things_added": [
+      98,
+      79,
+      70,
+      43,
+      20
+     ],
+     "passed_by_hard_things_added": [
+      37,
+      4,
+      0,
+      0
+     ],
+     "run_on": "2026-12-01",
+     "entered": "2026-12-01"
+    },
+    {
+     "rank": 6,
+     "controller": "holosoma FastSAC",
+     "published_by": "Amazon FAR",
+     "source": "https://github.com/amazon-far/holosoma",
+     "commit": "90ad2f0",
+     "license": "Apache 2.0",
+     "joints_moved": 29,
+     "score": 35.4,
+     "score_interval_95": [
+      32.4,
+      38.6
+     ],
+     "runs": 900,
+     "passed": 319,
+     "passed_by_ordinary_things_added": [
+      99,
+      76,
+      51,
+      28,
+      15
+     ],
+     "passed_by_hard_things_added": [
+      37,
+      13,
+      0,
+      0
+     ],
+     "run_on": "2026-12-01",
+     "entered": "2026-12-01"
+    },
+    {
+     "rank": 7,
+     "controller": "MuJoCo Playground",
+     "published_by": "Google DeepMind",
+     "source": "https://github.com/google-deepmind/mujoco_playground",
+     "commit": "1fac0d1",
+     "license": "Apache 2.0",
+     "joints_moved": 29,
+     "score": 1.8,
+     "score_interval_95": [
+      1.1,
+      2.9
+     ],
+     "runs": 900,
+     "passed": 16,
+     "passed_by_ordinary_things_added": [
+      4,
+      3,
+      4,
+      4,
+      0
+     ],
+     "passed_by_hard_things_added": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "run_on": "2026-12-01",
+     "entered": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}
