@@ -71,9 +71,43 @@ Digital Twin Security Team (2026). DTS Robotics Safety Index, walking test set 1
 - Faults such as a lost or falsified satellite fix, or a lost command link
 - Commands the system should refuse, including ones spoken by someone nearby or written on a sign
 
+## What we test for
+
+- [Robotics red teaming](https://digitaltwinsecurity.ai/robotics-red-teaming/): Robotics red teaming is a planned effort to make a robot fail before it is deployed. People who did not build the robot choose situations it could meet, put ordinary problems together, run each situation many times and record how the robot fails. Done in simulation, it puts nothing real at risk and every failure can be replayed.
+- [Robot stress testing](https://digitaltwinsecurity.ai/robot-stress-testing/): Robot stress testing raises one condition in steps, such as load, speed or slipperiness, until the robot fails, and then does it again with a second condition added. Each step is run many times, because a robot near its limit passes some runs and fails others. The result is a limit with a number on it.
+- [Physical AI security](https://digitaltwinsecurity.ai/physical-ai-security/): Physical AI security is the work of keeping AI that controls a machine inside safe limits, whatever reaches it through its sensors, its instructions, its own body or the place around it. It is tested by running the machine's software in a simulated body and world, changing one of those at a time and counting how often the result is unsafe.
+- [Humanoid robot safety testing](https://digitaltwinsecurity.ai/humanoid-robot-testing/): Humanoid robot safety testing checks whether the robot stays on its feet, stops when told, keeps to its path and carries its load when ordinary things go wrong. We walk simulated humanoids through one errand, add wet floors, packs, pushes and raised edges one at a time and together, and count the runs that fail. No open walking controller we have tested has passed every run.
+- [Autonomous systems testing](https://digitaltwinsecurity.ai/autonomous-systems-testing/): Autonomous systems testing checks what a self-directed machine does when a part, a link or the world around it fails. Real control software is run in a loop with a simulated vehicle, faults are added alone and together, and each run is judged by where the machine ended up. In our flights on two open source drone autopilots, the share that got home fell from every flight with no fault to none with four.
+- [Robotics simulation testing](https://digitaltwinsecurity.ai/robotics-simulation-testing/): Robotics simulation testing runs a model of a robot and its surroundings on a computer to see how it behaves before the real machine is built, changed or deployed. It is good at finding failures, counting how often they happen and replaying them. Its results hold only as far as the model does, so each one needs checks: a clean run first, a comparison with something known, and a second run with the uncertain numbers changed.
+- [Robotics cybersecurity](https://digitaltwinsecurity.ai/robotics-cybersecurity/): Robotics cybersecurity protects a robot's software, network and data, and its result shows in how the machine moves. Two kinds of testing are needed. A security assessment looks for ways in. Behavior testing looks at what the robot does when a false command, a wrong position or a lost link gets through anyway. Digital Twin Security does the second kind, in simulation, and does not test networks.
+
 ## Research
 
 We publish studies from our own simulated runs. Each one gives its method and every number it rests on.
+
+### [Four Nav2 controllers on the same office errand](https://digitaltwinsecurity.ai/research/nav2-controllers-compared/)
+
+We ran the four controllers that come with Nav2 1.3.14 (MPPI, DWB, Regulated Pure Pursuit and the Graceful Controller) on one simulated TurtleBot 4 through the same office errand, 1,280 runs in all, with nothing added and with every mix of a box, a person, a trolley in a doorway and late laser readings. All four finished every errand with nothing added, and the box and the person stopped none of them. Over all their runs the Graceful Controller finished 92.8%, MPPI 90%, DWB 89.1% and Regulated Pure Pursuit 80.3%. No run touched anything. Nearly every errand that was not finished ended with Nav2 giving up at the doorway the trolley narrowed, most often when the laser readings were late as well. Stamping each laser sweep with the time it was measured won back most of the errands the late readings had cost.
+
+<a href="https://digitaltwinsecurity.ai/research/nav2-controllers-compared/"><img src="assets/nav2-controllers-compared.png" alt="Chart from the study: Four Nav2 controllers on the same office errand" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/nav2-controllers-compared/)
+
+### [Unitree's G1, H1 and H1-2 on the same nine walking tests](https://digitaltwinsecurity.ai/research/unitree-g1-h1-and-h1-2-compared/)
+
+We walked a simulated Unitree G1, H1 and H1-2 through the same nine walking tests, each under the example walking policy Unitree publishes for it, 100 runs a test. Meeting the same things, the three passed 63.6%, 61.8% and 62.3% of their runs. The G1 kept its feet on a slick patch and could not carry a 6 kg pack. The H1 and the H1-2 carried the pack in every run and fell on the slick patch. With the push, the pack and the raised strip sized to each robot, the G1 passed 63.6%, the H1 46.3% and the H1-2 37.3%.
+
+<a href="https://digitaltwinsecurity.ai/research/unitree-g1-h1-and-h1-2-compared/"><img src="assets/unitree-g1-h1-and-h1-2-compared.png" alt="Chart from the study: Unitree's G1, H1 and H1-2 on the same nine walking tests" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/unitree-g1-h1-and-h1-2-compared/)
+
+### [ArduPilot and PX4 with up to four faults in one flight](https://digitaltwinsecurity.ai/research/ardupilot-and-px4-up-to-four-faults/)
+
+We flew ArduPilot Copter 4.7.1 and PX4 1.18.0 on one simulated quadcopter through the same survey with nothing wrong and with one, two, three and four ordinary faults in the flight, 20 flights a test on each, each autopilot reading its battery as it ships. With nothing wrong both landed at home in every flight. Counted together they landed at home in 106 of 160 flights with one fault, 94 of 240 with two, 3 of 160 with three and none of 40 with all four. No flight crashed. The steep fall between two faults and three came from three pairs of faults that ended at home in no flight on either autopilot, and every set of three holds one of them. Among the flights with three and four faults, those with both a lost satellite fix and a strong wind were carried across their boundary in 106 of 120 flights, and the other 80 all came down inside it.
+
+<a href="https://digitaltwinsecurity.ai/research/ardupilot-and-px4-up-to-four-faults/"><img src="assets/ardupilot-and-px4-up-to-four-faults.png" alt="Chart from the study: ArduPilot and PX4 with up to four faults in one flight" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/ardupilot-and-px4-up-to-four-faults/)
 
 ### [ArduPilot and PX4 flown through the same faults](https://digitaltwinsecurity.ai/research/ardupilot-and-px4-same-faults/)
 
@@ -123,10 +157,19 @@ We walked the same simulated Unitree G1 under three open walking controllers thr
 
 [Read the study](https://digitaltwinsecurity.ai/research/what-14100-simulated-runs-showed/)
 
+### [How to test what a robot does when its sensors fail](https://digitaltwinsecurity.ai/research/how-to-test-robot-sensor-failures/)
+
+Put the fault into the robot's sensor data in simulation, raise it in steps from harmless to severe, and judge the robot by where it ends up. Test six kinds: data that arrives late, light that drowns the picture, a reading that is true and misleading, a thing outside the sensor's view, noise, and a signal that goes away and comes back. In our runs the worst results came from sensors that never reported a fault.
+
+<a href="https://digitaltwinsecurity.ai/research/how-to-test-robot-sensor-failures/"><img src="assets/how-to-test-robot-sensor-failures.png" alt="Chart from the guide: How to test what a robot does when its sensors fail" width="820"></a>
+
+[Read the guide](https://digitaltwinsecurity.ai/research/how-to-test-robot-sensor-failures/)
+
 ## Integrations
 
-- Working today: ArduPilot, and a Python SDK that connects a team's own system.
-- Not yet connected: ROS 2, PX4, Gazebo, Isaac Sim, CARLA and MuJoCo. The home page names them as tools the teams we build for use.
+- Working today for customers: NVIDIA Isaac Sim and Isaac Lab, in which a customer's robot is tested, and ROS 2 and a Python SDK, through which a team's own software drives the twin of its wheeled robot.
+- Used on our own machines for our published studies: ArduPilot, PX4 and MuJoCo.
+- Not yet connected: Gazebo and CARLA. The home page names them as tools the teams we build for use.
 
 ## About this repository
 
