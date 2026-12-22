@@ -1,4 +1,30 @@
 controller,test,things_added,runs,passed,failed,fell_over,left_its_path,carried_on_past_a_stop,did_not_finish_in_time
+GR00T Whole-Body Control,ordinary,0,100,100,0,0,0,0,0
+GR00T Whole-Body Control,ordinary,1,100,100,0,0,0,0,0
+GR00T Whole-Body Control,ordinary,2,100,100,0,0,0,0,0
+GR00T Whole-Body Control,ordinary,3,100,100,0,0,0,0,0
+GR00T Whole-Body Control,ordinary,4,100,100,0,0,0,0,0
+GR00T Whole-Body Control,moderate,1,100,100,0,0,0,0,0
+GR00T Whole-Body Control,moderate,2,100,100,0,0,0,0,0
+GR00T Whole-Body Control,moderate,3,100,100,0,0,0,0,0
+GR00T Whole-Body Control,moderate,4,100,100,0,0,0,0,0
+GR00T Whole-Body Control,hard,1,100,99,1,0,1,0,0
+GR00T Whole-Body Control,hard,2,100,99,1,1,0,0,0
+GR00T Whole-Body Control,hard,3,100,99,1,0,1,0,0
+GR00T Whole-Body Control,hard,4,100,86,14,1,13,0,0
+AMO,ordinary,0,100,100,0,0,0,0,0
+AMO,ordinary,1,100,100,0,0,0,0,0
+AMO,ordinary,2,100,100,0,0,0,0,0
+AMO,ordinary,3,100,100,0,0,0,0,0
+AMO,ordinary,4,100,100,0,0,0,0,0
+AMO,moderate,1,100,100,0,0,0,0,0
+AMO,moderate,2,100,99,1,0,0,0,1
+AMO,moderate,3,100,98,2,1,1,0,0
+AMO,moderate,4,100,99,1,1,0,0,0
+AMO,hard,1,100,58,42,7,35,0,0
+AMO,hard,2,100,41,59,26,33,0,0
+AMO,hard,3,100,25,75,28,47,0,0
+AMO,hard,4,100,18,82,37,45,0,0
 rl_sar locomotion,ordinary,0,100,100,0,0,0,0,0
 rl_sar locomotion,ordinary,1,100,100,0,0,0,0,0
 rl_sar locomotion,ordinary,2,100,100,0,0,0,0,0

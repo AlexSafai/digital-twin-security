@@ -5,7 +5,7 @@ Updated 2026-12-21
 These results are published by Digital Twin Security LLC. You are welcome to use and share them with credit. Please cite the index as its page suggests.
 
 walking-1.1.csv
-  Humanoid walking controllers, walking test set 1.1: one row for each controller, with its score, its counts and its source. 7 rows.
+  Humanoid walking controllers, walking test set 1.1: one row for each controller, with its score, its counts and its source. 9 rows.
   rank: place in the table, best first
   controller, published_by: the policy file and who published it
   source, commit, license: where it is published, the version run and its terms
@@ -19,14 +19,14 @@ walking-1.1.csv
   run_on, entered: the day the last of the runs were made and the day the entry went into the index
 
 walking-1.1-tests.csv
-  Humanoid walking controllers, walking test set 1.1: one row for each controller on each test, with how its failed runs ended. 91 rows.
+  Humanoid walking controllers, walking test set 1.1: one row for each controller on each test, with how its failed runs ended. 117 rows.
   controller: the policy file
   test, things_added: ordinary, moderate or hard, and how many things were added to the errand
   runs, passed, failed: counts of the 100 runs of that test
   fell_over, left_its_path, carried_on_past_a_stop, did_not_finish_in_time: how the failed runs ended, each run counted once
 
 walking-1.1-runs.csv
-  Humanoid walking controllers, walking test set 1.1: every run as a row, with what was added to it and how it ended. 9,100 rows.
+  Humanoid walking controllers, walking test set 1.1: every run as a row, with what was added to it and how it ended. 11,700 rows.
   controller: the policy file
   test, things_added: ordinary, moderate or hard, and how many things were added to the errand
   version: which of the 100 versions of the test it was. Every controller met the same ones

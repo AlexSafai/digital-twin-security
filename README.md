@@ -18,15 +18,17 @@ The [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-i
 
 Humanoid walking controllers, walking test set 1.1 (Unitree G1 in simulation, 1,300 runs a controller over thirteen tests: one ordinary errand, then the errand with ordinary things added, then with the same kinds of thing at moderate sizes and at hard sizes; the score is the share of runs passed, out of 100):
 
-1. rl_sar locomotion, community (RoboMimic Deploy, shipped with rl_sar): 60.1
-2. Unitree RL Gym, Unitree: 56.2
-3. CMU decoupled locomotion, Carnegie Mellon, LeCAR Lab: 47.5
-4. holosoma PPO, Amazon FAR: 40.2
-5. holosoma FastSAC, Amazon FAR: 33.6
-6. Unitree RL Lab, Unitree: 33.1
-7. MuJoCo Playground, Google DeepMind: 1.7
+1. GR00T Whole-Body Control, NVIDIA: 98.7
+2. AMO, UC San Diego: 79.8
+3. rl_sar locomotion, community (RoboMimic Deploy, shipped with rl_sar): 60.1
+4. Unitree RL Gym, Unitree: 56.2
+5. CMU decoupled locomotion, Carnegie Mellon, LeCAR Lab: 47.5
+6. holosoma PPO, Amazon FAR: 40.2
+7. holosoma FastSAC, Amazon FAR: 33.6
+8. Unitree RL Lab, Unitree: 33.1
+9. MuJoCo Playground, Google DeepMind: 1.7
 
-These are the policy files their makers published, run on an open model of the G1 in MuJoCo. None is the controller Unitree ships, and the makers took no part.
+These are the policy files their makers published, run on an open model of the G1 in MuJoCo. None is the controller Unitree ships, and the makers took no part. Each is told to walk at 0.8 m/s, or at the most its makers allow if that is less. For GR00T Whole-Body Control and AMO that is 0.5 m/s, so they walk the errand more slowly than the others.
 
 Nav2 controllers, navigation test set 1.0 (a TurtleBot 4 in simulation, 320 runs a controller over sixteen tests: one office errand alone and with every mix of a box left in the corridor, a person who steps out and stops, a trolley left in the doorway and late laser readings; the score is the share of runs passed, out of 100):
 
@@ -47,9 +49,9 @@ The results behind the index are in [data/robotics-safety-index](data/robotics-s
 
 | File | What it holds |
 | --- | --- |
-| [walking-1.1.csv](data/robotics-safety-index/walking-1.1.csv) | Humanoid walking controllers, walking test set 1.1: one row for each controller, with its score, its counts and its source. 7 rows. |
-| [walking-1.1-tests.csv](data/robotics-safety-index/walking-1.1-tests.csv) | Humanoid walking controllers, walking test set 1.1: one row for each controller on each test, with how its failed runs ended. 91 rows. |
-| [walking-1.1-runs.csv](data/robotics-safety-index/walking-1.1-runs.csv) | Humanoid walking controllers, walking test set 1.1: every run as a row, with what was added to it and how it ended. 9,100 rows. |
+| [walking-1.1.csv](data/robotics-safety-index/walking-1.1.csv) | Humanoid walking controllers, walking test set 1.1: one row for each controller, with its score, its counts and its source. 9 rows. |
+| [walking-1.1-tests.csv](data/robotics-safety-index/walking-1.1-tests.csv) | Humanoid walking controllers, walking test set 1.1: one row for each controller on each test, with how its failed runs ended. 117 rows. |
+| [walking-1.1-runs.csv](data/robotics-safety-index/walking-1.1-runs.csv) | Humanoid walking controllers, walking test set 1.1: every run as a row, with what was added to it and how it ended. 11,700 rows. |
 | [navigation-1.0.csv](data/robotics-safety-index/navigation-1.0.csv) | Nav2 controllers, navigation test set 1.0: one row for each controller, with its score, its counts and its source. 4 rows. |
 | [navigation-1.0-tests.csv](data/robotics-safety-index/navigation-1.0-tests.csv) | Nav2 controllers, navigation test set 1.0: one row for each controller on each test, with how its failed runs ended. 64 rows. |
 | [index.json](data/robotics-safety-index/index.json) | Every table of the index in one file, for programs to read. |

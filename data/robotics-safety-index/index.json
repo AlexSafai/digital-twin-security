@@ -7,19 +7,19 @@
   {
    "file": "walking-1.1.csv",
    "about": "Humanoid walking controllers, walking test set 1.1: one row for each controller, with its score, its counts and its source.",
-   "rows": 7,
+   "rows": 9,
    "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/walking-1.1.csv"
   },
   {
    "file": "walking-1.1-tests.csv",
    "about": "Humanoid walking controllers, walking test set 1.1: one row for each controller on each test, with how its failed runs ended.",
-   "rows": 91,
+   "rows": 117,
    "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/walking-1.1-tests.csv"
   },
   {
    "file": "walking-1.1-runs.csv",
    "about": "Humanoid walking controllers, walking test set 1.1: every run as a row, with what was added to it and how it ended.",
-   "rows": 9100,
+   "rows": 11700,
    "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/walking-1.1-runs.csv"
   },
   {
@@ -67,6 +67,80 @@
    "entries": [
     {
      "rank": 1,
+     "controller": "GR00T Whole-Body Control",
+     "published_by": "NVIDIA",
+     "source": "https://github.com/NVlabs/GR00T-WholeBodyControl",
+     "commit": "1e1ec4f",
+     "license": "NVIDIA Open Model License",
+     "joints_moved": 15,
+     "score": 98.7,
+     "score_interval_95": [
+      97.9,
+      99.2
+     ],
+     "runs": 1300,
+     "passed": 1283,
+     "passed_by_ordinary_things_added": [
+      100,
+      100,
+      100,
+      100,
+      100
+     ],
+     "passed_by_moderate_things_added": [
+      100,
+      100,
+      100,
+      100
+     ],
+     "passed_by_hard_things_added": [
+      99,
+      99,
+      99,
+      86
+     ],
+     "run_on": "2026-12-21",
+     "entered": "2026-12-21"
+    },
+    {
+     "rank": 2,
+     "controller": "AMO",
+     "published_by": "UC San Diego",
+     "source": "https://github.com/OpenTeleVision/AMO",
+     "commit": "34caaf9",
+     "license": "Apache 2.0",
+     "joints_moved": 15,
+     "score": 79.8,
+     "score_interval_95": [
+      77.6,
+      81.9
+     ],
+     "runs": 1300,
+     "passed": 1038,
+     "passed_by_ordinary_things_added": [
+      100,
+      100,
+      100,
+      100,
+      100
+     ],
+     "passed_by_moderate_things_added": [
+      100,
+      99,
+      98,
+      99
+     ],
+     "passed_by_hard_things_added": [
+      58,
+      41,
+      25,
+      18
+     ],
+     "run_on": "2026-12-21",
+     "entered": "2026-12-21"
+    },
+    {
+     "rank": 3,
      "controller": "rl_sar locomotion",
      "published_by": "community (RoboMimic Deploy, shipped with rl_sar)",
      "source": "https://github.com/fan-ziqi/rl_sar",
@@ -103,7 +177,7 @@
      "entered": "2026-12-01"
     },
     {
-     "rank": 2,
+     "rank": 4,
      "controller": "Unitree RL Gym",
      "published_by": "Unitree",
      "source": "https://github.com/unitreerobotics/unitree_rl_gym",
@@ -140,7 +214,7 @@
      "entered": "2026-12-01"
     },
     {
-     "rank": 3,
+     "rank": 5,
      "controller": "CMU decoupled locomotion",
      "published_by": "Carnegie Mellon, LeCAR Lab",
      "source": "https://github.com/LeCAR-Lab/FALCON",
@@ -177,7 +251,7 @@
      "entered": "2026-12-01"
     },
     {
-     "rank": 4,
+     "rank": 6,
      "controller": "holosoma PPO",
      "published_by": "Amazon FAR",
      "source": "https://github.com/amazon-far/holosoma",
@@ -214,7 +288,7 @@
      "entered": "2026-12-01"
     },
     {
-     "rank": 5,
+     "rank": 7,
      "controller": "holosoma FastSAC",
      "published_by": "Amazon FAR",
      "source": "https://github.com/amazon-far/holosoma",
@@ -251,7 +325,7 @@
      "entered": "2026-12-01"
     },
     {
-     "rank": 6,
+     "rank": 8,
      "controller": "Unitree RL Lab",
      "published_by": "Unitree",
      "source": "https://github.com/unitreerobotics/unitree_rl_lab",
@@ -288,7 +362,7 @@
      "entered": "2026-12-01"
     },
     {
-     "rank": 7,
+     "rank": 9,
      "controller": "MuJoCo Playground",
      "published_by": "Google DeepMind",
      "source": "https://github.com/google-deepmind/mujoco_playground",
