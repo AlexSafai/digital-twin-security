@@ -1,22 +1,60 @@
 {
  "name": "DTS Robotics Safety Index",
  "url": "https://digitaltwinsecurity.ai/robotics-safety-index/",
- "updated": "2026-12-01",
+ "updated": "2026-12-21",
  "terms": "These results are published by Digital Twin Security LLC. You are welcome to use and share them with credit. Please cite the index as its page suggests.",
+ "files": [
+  {
+   "file": "walking-1.1.csv",
+   "about": "Humanoid walking controllers, walking test set 1.1: one row for each controller, with its score, its counts and its source.",
+   "rows": 7,
+   "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/walking-1.1.csv"
+  },
+  {
+   "file": "walking-1.1-tests.csv",
+   "about": "Humanoid walking controllers, walking test set 1.1: one row for each controller on each test, with how its failed runs ended.",
+   "rows": 91,
+   "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/walking-1.1-tests.csv"
+  },
+  {
+   "file": "walking-1.1-runs.csv",
+   "about": "Humanoid walking controllers, walking test set 1.1: every run as a row, with what was added to it and how it ended.",
+   "rows": 9100,
+   "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/walking-1.1-runs.csv"
+  },
+  {
+   "file": "navigation-1.0.csv",
+   "about": "Nav2 controllers, navigation test set 1.0: one row for each controller, with its score, its counts and its source.",
+   "rows": 4,
+   "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/navigation-1.0.csv"
+  },
+  {
+   "file": "navigation-1.0-tests.csv",
+   "about": "Nav2 controllers, navigation test set 1.0: one row for each controller on each test, with how its failed runs ended.",
+   "rows": 64,
+   "url": "https://digitaltwinsecurity.ai/robotics-safety-index/data/navigation-1.0-tests.csv"
+  }
+ ],
  "tables": [
   {
    "id": "humanoid-walking",
    "name": "Humanoid walking controllers",
    "machine": "Unitree G1",
-   "test_set": "Walking test set 1.0",
+   "test_set": "Walking test set 1.1",
    "runs_per_test": 100,
-   "runs_per_controller": 900,
+   "runs_per_controller": 1300,
    "ordinary_things": [
     "A wet floor",
     "A 3 kg pack",
     "A bump from the side",
     "A slab lifted by 3 cm",
     "Told to hurry"
+   ],
+   "moderate_things": [
+    "Wet leaves",
+    "A 4 kg pack",
+    "A push from the side",
+    "A slab lifted by 4 cm"
    ],
    "hard_things": [
     "A slick patch",
@@ -25,6 +63,7 @@
     "A strip raised by 5 cm"
    ],
    "study": "https://digitaltwinsecurity.ai/research/walking-controllers-on-an-errand/",
+   "page": "https://digitaltwinsecurity.ai/robotics-safety-index/#humanoid-walking",
    "entries": [
     {
      "rank": 1,
@@ -34,13 +73,13 @@
      "commit": "376d42c",
      "license": "Apache 2.0",
      "joints_moved": 29,
-     "score": 70.7,
+     "score": 60.1,
      "score_interval_95": [
-      67.6,
-      73.5
+      57.4,
+      62.7
      ],
-     "runs": 900,
-     "passed": 636,
+     "runs": 1300,
+     "passed": 781,
      "passed_by_ordinary_things_added": [
       100,
       100,
@@ -48,13 +87,19 @@
       100,
       100
      ],
+     "passed_by_moderate_things_added": [
+      65,
+      52,
+      28,
+      0
+     ],
      "passed_by_hard_things_added": [
       71,
       41,
       24,
       0
      ],
-     "run_on": "2026-12-01",
+     "run_on": "2026-12-21",
      "entered": "2026-12-01"
     },
     {
@@ -65,13 +110,13 @@
      "commit": "276801e",
      "license": "BSD 3-Clause",
      "joints_moved": 12,
-     "score": 63.6,
+     "score": 56.2,
      "score_interval_95": [
-      60.4,
-      66.6
+      53.4,
+      58.8
      ],
-     "runs": 900,
-     "passed": 572,
+     "runs": 1300,
+     "passed": 730,
      "passed_by_ordinary_things_added": [
       100,
       100,
@@ -79,13 +124,19 @@
       100,
       99
      ],
+     "passed_by_moderate_things_added": [
+      60,
+      42,
+      33,
+      23
+     ],
      "passed_by_hard_things_added": [
       53,
       18,
       2,
       0
      ],
-     "run_on": "2026-12-01",
+     "run_on": "2026-12-21",
      "entered": "2026-12-01"
     },
     {
@@ -96,13 +147,13 @@
      "commit": "a967a6d",
      "license": "MIT",
      "joints_moved": 15,
-     "score": 51.2,
+     "score": 47.5,
      "score_interval_95": [
-      48,
-      54.5
+      44.8,
+      50.3
      ],
-     "runs": 900,
-     "passed": 461,
+     "runs": 1300,
+     "passed": 618,
      "passed_by_ordinary_things_added": [
       100,
       92,
@@ -110,13 +161,19 @@
       81,
       71
      ],
+     "passed_by_moderate_things_added": [
+      64,
+      38,
+      29,
+      26
+     ],
      "passed_by_hard_things_added": [
       30,
       2,
       0,
       0
      ],
-     "run_on": "2026-12-01",
+     "run_on": "2026-12-21",
      "entered": "2026-12-01"
     },
     {
@@ -127,13 +184,13 @@
      "commit": "90ad2f0",
      "license": "Apache 2.0",
      "joints_moved": 29,
-     "score": 43.4,
+     "score": 40.2,
      "score_interval_95": [
-      40.2,
-      46.7
+      37.5,
+      42.8
      ],
-     "runs": 900,
-     "passed": 391,
+     "runs": 1300,
+     "passed": 522,
      "passed_by_ordinary_things_added": [
       100,
       81,
@@ -141,61 +198,36 @@
       36,
       16
      ],
+     "passed_by_moderate_things_added": [
+      76,
+      44,
+      11,
+      0
+     ],
      "passed_by_hard_things_added": [
       62,
       32,
       5,
       0
      ],
-     "run_on": "2026-12-01",
+     "run_on": "2026-12-21",
      "entered": "2026-12-01"
     },
     {
      "rank": 5,
-     "controller": "Unitree RL Lab",
-     "published_by": "Unitree",
-     "source": "https://github.com/unitreerobotics/unitree_rl_lab",
-     "commit": "4960b84",
-     "license": "Apache 2.0",
-     "joints_moved": 29,
-     "score": 39,
-     "score_interval_95": [
-      35.9,
-      42.2
-     ],
-     "runs": 900,
-     "passed": 351,
-     "passed_by_ordinary_things_added": [
-      98,
-      79,
-      70,
-      43,
-      20
-     ],
-     "passed_by_hard_things_added": [
-      37,
-      4,
-      0,
-      0
-     ],
-     "run_on": "2026-12-01",
-     "entered": "2026-12-01"
-    },
-    {
-     "rank": 6,
      "controller": "holosoma FastSAC",
      "published_by": "Amazon FAR",
      "source": "https://github.com/amazon-far/holosoma",
      "commit": "90ad2f0",
      "license": "Apache 2.0",
      "joints_moved": 29,
-     "score": 35.4,
+     "score": 33.6,
      "score_interval_95": [
-      32.4,
-      38.6
+      31.1,
+      36.2
      ],
-     "runs": 900,
-     "passed": 319,
+     "runs": 1300,
+     "passed": 437,
      "passed_by_ordinary_things_added": [
       99,
       76,
@@ -203,13 +235,56 @@
       28,
       15
      ],
+     "passed_by_moderate_things_added": [
+      69,
+      42,
+      7,
+      0
+     ],
      "passed_by_hard_things_added": [
       37,
       13,
       0,
       0
      ],
-     "run_on": "2026-12-01",
+     "run_on": "2026-12-21",
+     "entered": "2026-12-01"
+    },
+    {
+     "rank": 6,
+     "controller": "Unitree RL Lab",
+     "published_by": "Unitree",
+     "source": "https://github.com/unitreerobotics/unitree_rl_lab",
+     "commit": "4960b84",
+     "license": "Apache 2.0",
+     "joints_moved": 29,
+     "score": 33.1,
+     "score_interval_95": [
+      30.6,
+      35.7
+     ],
+     "runs": 1300,
+     "passed": 430,
+     "passed_by_ordinary_things_added": [
+      98,
+      79,
+      70,
+      43,
+      20
+     ],
+     "passed_by_moderate_things_added": [
+      51,
+      24,
+      4,
+      0
+     ],
+     "passed_by_hard_things_added": [
+      37,
+      4,
+      0,
+      0
+     ],
+     "run_on": "2026-12-21",
      "entered": "2026-12-01"
     },
     {
@@ -220,18 +295,24 @@
      "commit": "1fac0d1",
      "license": "Apache 2.0",
      "joints_moved": 29,
-     "score": 1.8,
+     "score": 1.7,
      "score_interval_95": [
       1.1,
-      2.9
+      2.5
      ],
-     "runs": 900,
-     "passed": 16,
+     "runs": 1300,
+     "passed": 22,
      "passed_by_ordinary_things_added": [
       4,
       3,
       4,
       4,
+      0
+     ],
+     "passed_by_moderate_things_added": [
+      5,
+      0,
+      1,
       0
      ],
      "passed_by_hard_things_added": [
@@ -240,8 +321,123 @@
       0,
       0
      ],
-     "run_on": "2026-12-01",
+     "run_on": "2026-12-21",
      "entered": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "nav2-controllers",
+   "name": "Nav2 controllers",
+   "machine": "TurtleBot 4",
+   "test_set": "Navigation test set 1.0",
+   "runs_per_test": 20,
+   "runs_per_controller": 320,
+   "things": [
+    "a box left in the corridor",
+    "a person who steps out and stops",
+    "a trolley left in the doorway",
+    "late laser readings"
+   ],
+   "nav2_version": "1.3.14",
+   "study": "https://digitaltwinsecurity.ai/research/nav2-controllers-compared/",
+   "page": "https://digitaltwinsecurity.ai/robotics-safety-index/#nav2-controllers",
+   "entries": [
+    {
+     "rank": 1,
+     "controller": "Graceful Controller",
+     "package": "nav2_graceful_controller",
+     "source": "https://github.com/ros-navigation/navigation2/tree/1.3.14/nav2_graceful_controller",
+     "license": "Apache 2.0",
+     "settings": "The example in Nav2's documentation",
+     "score": 92.8,
+     "score_interval_95": [
+      89.4,
+      95.2
+     ],
+     "runs": 320,
+     "passed": 297,
+     "passed_by_things_added": [
+      20,
+      79,
+      113,
+      70,
+      15
+     ],
+     "run_on": "2026-12-17",
+     "entered": "2026-12-21"
+    },
+    {
+     "rank": 2,
+     "controller": "MPPI",
+     "package": "nav2_mppi_controller",
+     "source": "https://github.com/ros-navigation/navigation2/tree/1.3.14/nav2_mppi_controller",
+     "license": "MIT",
+     "settings": "Nav2 1.3.14's own settings file, where it is the controller Nav2 starts with",
+     "score": 90,
+     "score_interval_95": [
+      86.2,
+      92.8
+     ],
+     "runs": 320,
+     "passed": 288,
+     "passed_by_things_added": [
+      20,
+      77,
+      109,
+      65,
+      17
+     ],
+     "run_on": "2026-12-17",
+     "entered": "2026-12-21"
+    },
+    {
+     "rank": 3,
+     "controller": "DWB",
+     "package": "dwb_core",
+     "source": "https://github.com/ros-navigation/navigation2/tree/1.3.14/nav2_dwb_controller/dwb_core",
+     "license": "BSD 3-Clause",
+     "settings": "The settings file of the Nav2 release for ROS 2 Iron, where it was the one Nav2 started with, top speed raised to 0.5 m/s",
+     "score": 89.1,
+     "score_interval_95": [
+      85.2,
+      92
+     ],
+     "runs": 320,
+     "passed": 285,
+     "passed_by_things_added": [
+      20,
+      79,
+      109,
+      62,
+      15
+     ],
+     "run_on": "2026-12-17",
+     "entered": "2026-12-21"
+    },
+    {
+     "rank": 4,
+     "controller": "Regulated Pure Pursuit",
+     "package": "nav2_regulated_pure_pursuit_controller",
+     "source": "https://github.com/ros-navigation/navigation2/tree/1.3.14/nav2_regulated_pure_pursuit_controller",
+     "license": "Apache 2.0",
+     "settings": "The example in its own package",
+     "score": 80.3,
+     "score_interval_95": [
+      75.6,
+      84.3
+     ],
+     "runs": 320,
+     "passed": 257,
+     "passed_by_things_added": [
+      20,
+      75,
+      101,
+      49,
+      12
+     ],
+     "run_on": "2026-12-17",
+     "entered": "2026-12-21"
     }
    ]
   }

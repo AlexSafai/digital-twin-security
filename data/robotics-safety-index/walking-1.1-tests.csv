@@ -1,0 +1,92 @@
+controller,test,things_added,runs,passed,failed,fell_over,left_its_path,carried_on_past_a_stop,did_not_finish_in_time
+rl_sar locomotion,ordinary,0,100,100,0,0,0,0,0
+rl_sar locomotion,ordinary,1,100,100,0,0,0,0,0
+rl_sar locomotion,ordinary,2,100,100,0,0,0,0,0
+rl_sar locomotion,ordinary,3,100,100,0,0,0,0,0
+rl_sar locomotion,ordinary,4,100,100,0,0,0,0,0
+rl_sar locomotion,moderate,1,100,65,35,0,0,35,0
+rl_sar locomotion,moderate,2,100,52,48,2,0,46,0
+rl_sar locomotion,moderate,3,100,28,72,1,0,71,0
+rl_sar locomotion,moderate,4,100,0,100,2,1,97,0
+rl_sar locomotion,hard,1,100,71,29,4,25,0,0
+rl_sar locomotion,hard,2,100,41,59,30,29,0,0
+rl_sar locomotion,hard,3,100,24,76,65,11,0,0
+rl_sar locomotion,hard,4,100,0,100,97,3,0,0
+Unitree RL Gym,ordinary,0,100,100,0,0,0,0,0
+Unitree RL Gym,ordinary,1,100,100,0,0,0,0,0
+Unitree RL Gym,ordinary,2,100,100,0,0,0,0,0
+Unitree RL Gym,ordinary,3,100,100,0,0,0,0,0
+Unitree RL Gym,ordinary,4,100,99,1,0,0,1,0
+Unitree RL Gym,moderate,1,100,60,40,0,5,35,0
+Unitree RL Gym,moderate,2,100,42,58,1,14,43,0
+Unitree RL Gym,moderate,3,100,33,67,3,20,44,0
+Unitree RL Gym,moderate,4,100,23,77,9,20,48,0
+Unitree RL Gym,hard,1,100,53,47,21,22,4,0
+Unitree RL Gym,hard,2,100,18,82,65,17,0,0
+Unitree RL Gym,hard,3,100,2,98,84,14,0,0
+Unitree RL Gym,hard,4,100,0,100,100,0,0,0
+CMU decoupled locomotion,ordinary,0,100,100,0,0,0,0,0
+CMU decoupled locomotion,ordinary,1,100,92,8,6,2,0,0
+CMU decoupled locomotion,ordinary,2,100,85,15,14,1,0,0
+CMU decoupled locomotion,ordinary,3,100,81,19,18,1,0,0
+CMU decoupled locomotion,ordinary,4,100,71,29,29,0,0,0
+CMU decoupled locomotion,moderate,1,100,64,36,29,7,0,0
+CMU decoupled locomotion,moderate,2,100,38,62,55,7,0,0
+CMU decoupled locomotion,moderate,3,100,29,71,67,4,0,0
+CMU decoupled locomotion,moderate,4,100,26,74,72,2,0,0
+CMU decoupled locomotion,hard,1,100,30,70,69,1,0,0
+CMU decoupled locomotion,hard,2,100,2,98,94,4,0,0
+CMU decoupled locomotion,hard,3,100,0,100,100,0,0,0
+CMU decoupled locomotion,hard,4,100,0,100,100,0,0,0
+holosoma PPO,ordinary,0,100,100,0,0,0,0,0
+holosoma PPO,ordinary,1,100,81,19,19,0,0,0
+holosoma PPO,ordinary,2,100,59,41,39,2,0,0
+holosoma PPO,ordinary,3,100,36,64,64,0,0,0
+holosoma PPO,ordinary,4,100,16,84,83,1,0,0
+holosoma PPO,moderate,1,100,76,24,24,0,0,0
+holosoma PPO,moderate,2,100,44,56,56,0,0,0
+holosoma PPO,moderate,3,100,11,89,88,1,0,0
+holosoma PPO,moderate,4,100,0,100,100,0,0,0
+holosoma PPO,hard,1,100,62,38,37,1,0,0
+holosoma PPO,hard,2,100,32,68,68,0,0,0
+holosoma PPO,hard,3,100,5,95,95,0,0,0
+holosoma PPO,hard,4,100,0,100,100,0,0,0
+holosoma FastSAC,ordinary,0,100,99,1,1,0,0,0
+holosoma FastSAC,ordinary,1,100,76,24,20,4,0,0
+holosoma FastSAC,ordinary,2,100,51,49,47,2,0,0
+holosoma FastSAC,ordinary,3,100,28,72,68,4,0,0
+holosoma FastSAC,ordinary,4,100,15,85,85,0,0,0
+holosoma FastSAC,moderate,1,100,69,31,28,3,0,0
+holosoma FastSAC,moderate,2,100,42,58,52,6,0,0
+holosoma FastSAC,moderate,3,100,7,93,85,8,0,0
+holosoma FastSAC,moderate,4,100,0,100,100,0,0,0
+holosoma FastSAC,hard,1,100,37,63,44,11,8,0
+holosoma FastSAC,hard,2,100,13,87,72,13,2,0
+holosoma FastSAC,hard,3,100,0,100,98,2,0,0
+holosoma FastSAC,hard,4,100,0,100,96,4,0,0
+Unitree RL Lab,ordinary,0,100,98,2,0,2,0,0
+Unitree RL Lab,ordinary,1,100,79,21,5,16,0,0
+Unitree RL Lab,ordinary,2,100,70,30,12,18,0,0
+Unitree RL Lab,ordinary,3,100,43,57,23,33,1,0
+Unitree RL Lab,ordinary,4,100,20,80,52,26,2,0
+Unitree RL Lab,moderate,1,100,51,49,25,21,3,0
+Unitree RL Lab,moderate,2,100,24,76,53,18,5,0
+Unitree RL Lab,moderate,3,100,4,96,76,16,4,0
+Unitree RL Lab,moderate,4,100,0,100,97,1,2,0
+Unitree RL Lab,hard,1,100,37,63,36,27,0,0
+Unitree RL Lab,hard,2,100,4,96,79,17,0,0
+Unitree RL Lab,hard,3,100,0,100,99,1,0,0
+Unitree RL Lab,hard,4,100,0,100,100,0,0,0
+MuJoCo Playground,ordinary,0,100,4,96,2,93,1,0
+MuJoCo Playground,ordinary,1,100,3,97,6,85,6,0
+MuJoCo Playground,ordinary,2,100,4,96,16,77,3,0
+MuJoCo Playground,ordinary,3,100,4,96,50,43,3,0
+MuJoCo Playground,ordinary,4,100,0,100,64,33,3,0
+MuJoCo Playground,moderate,1,100,5,95,35,57,3,0
+MuJoCo Playground,moderate,2,100,0,100,67,29,4,0
+MuJoCo Playground,moderate,3,100,1,99,91,8,0,0
+MuJoCo Playground,moderate,4,100,0,100,100,0,0,0
+MuJoCo Playground,hard,1,100,1,99,74,25,0,0
+MuJoCo Playground,hard,2,100,0,100,99,1,0,0
+MuJoCo Playground,hard,3,100,0,100,100,0,0,0
+MuJoCo Playground,hard,4,100,0,100,100,0,0,0

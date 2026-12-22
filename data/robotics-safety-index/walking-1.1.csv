@@ -1,0 +1,8 @@
+rank,controller,published_by,source,commit,license,joints_moved,score,score_low_95,score_high_95,runs,passed,passed_0_ordinary,passed_1_ordinary,passed_2_ordinary,passed_3_ordinary,passed_4_ordinary,passed_1_moderate,passed_2_moderate,passed_3_moderate,passed_4_moderate,passed_1_hard,passed_2_hard,passed_3_hard,passed_4_hard,run_on,entered
+1,rl_sar locomotion,"community (RoboMimic Deploy, shipped with rl_sar)",https://github.com/fan-ziqi/rl_sar,376d42c,Apache 2.0,29,60.1,57.4,62.7,1300,781,100,100,100,100,100,65,52,28,0,71,41,24,0,2026-12-21,2026-12-01
+2,Unitree RL Gym,Unitree,https://github.com/unitreerobotics/unitree_rl_gym,276801e,BSD 3-Clause,12,56.2,53.4,58.8,1300,730,100,100,100,100,99,60,42,33,23,53,18,2,0,2026-12-21,2026-12-01
+3,CMU decoupled locomotion,"Carnegie Mellon, LeCAR Lab",https://github.com/LeCAR-Lab/FALCON,a967a6d,MIT,15,47.5,44.8,50.3,1300,618,100,92,85,81,71,64,38,29,26,30,2,0,0,2026-12-21,2026-12-01
+4,holosoma PPO,Amazon FAR,https://github.com/amazon-far/holosoma,90ad2f0,Apache 2.0,29,40.2,37.5,42.8,1300,522,100,81,59,36,16,76,44,11,0,62,32,5,0,2026-12-21,2026-12-01
+5,holosoma FastSAC,Amazon FAR,https://github.com/amazon-far/holosoma,90ad2f0,Apache 2.0,29,33.6,31.1,36.2,1300,437,99,76,51,28,15,69,42,7,0,37,13,0,0,2026-12-21,2026-12-01
+6,Unitree RL Lab,Unitree,https://github.com/unitreerobotics/unitree_rl_lab,4960b84,Apache 2.0,29,33.1,30.6,35.7,1300,430,98,79,70,43,20,51,24,4,0,37,4,0,0,2026-12-21,2026-12-01
+7,MuJoCo Playground,Google DeepMind,https://github.com/google-deepmind/mujoco_playground,1fac0d1,Apache 2.0,29,1.7,1.1,2.5,1300,22,4,3,4,4,0,5,0,1,0,1,0,0,0,2026-12-21,2026-12-01

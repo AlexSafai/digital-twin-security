@@ -14,19 +14,28 @@ Digital Twin Security LLC makes simulation testing software for teams that build
 
 ## Robotics Safety Index
 
-The [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) is an independent benchmark of publicly available robot controllers. Each one runs the same fixed tests in simulation, and the table is updated when a new controller is published. Last updated 1 December 2026.
+The [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index/) is an independent benchmark of publicly available robot controllers. Each one runs the same fixed tests in simulation, and a table is updated when a new controller is published. Last updated 21 December 2026.
 
-Humanoid walking controllers, walking test set 1.0 (Unitree G1 in simulation, 900 runs a controller over nine tests: one ordinary errand, then the errand with ordinary things added, then with the same things made harder; the score is the share of runs passed, out of 100):
+Humanoid walking controllers, walking test set 1.1 (Unitree G1 in simulation, 1,300 runs a controller over thirteen tests: one ordinary errand, then the errand with ordinary things added, then with the same kinds of thing at moderate sizes and at hard sizes; the score is the share of runs passed, out of 100):
 
-1. rl_sar locomotion, community (RoboMimic Deploy, shipped with rl_sar): 70.7
-2. Unitree RL Gym, Unitree: 63.6
-3. CMU decoupled locomotion, Carnegie Mellon, LeCAR Lab: 51.2
-4. holosoma PPO, Amazon FAR: 43.4
-5. Unitree RL Lab, Unitree: 39.0
-6. holosoma FastSAC, Amazon FAR: 35.4
-7. MuJoCo Playground, Google DeepMind: 1.8
+1. rl_sar locomotion, community (RoboMimic Deploy, shipped with rl_sar): 60.1
+2. Unitree RL Gym, Unitree: 56.2
+3. CMU decoupled locomotion, Carnegie Mellon, LeCAR Lab: 47.5
+4. holosoma PPO, Amazon FAR: 40.2
+5. holosoma FastSAC, Amazon FAR: 33.6
+6. Unitree RL Lab, Unitree: 33.1
+7. MuJoCo Playground, Google DeepMind: 1.7
 
 These are the policy files their makers published, run on an open model of the G1 in MuJoCo. None is the controller Unitree ships, and the makers took no part.
+
+Nav2 controllers, navigation test set 1.0 (a TurtleBot 4 in simulation, 320 runs a controller over sixteen tests: one office errand alone and with every mix of a box left in the corridor, a person who steps out and stops, a trolley left in the doorway and late laser readings; the score is the share of runs passed, out of 100):
+
+1. Graceful Controller: 92.8
+2. MPPI: 90.0
+3. DWB: 89.1
+4. Regulated Pure Pursuit: 80.3
+
+These are the controllers that come with Nav2 1.3.14, each run with settings its own project publishes. One setting is ours: DWB's top speed was raised from the 0.26 m/s it is published with to the 0.5 m/s the other three use. The makers of Nav2 took no part.
 
 <a href="https://digitaltwinsecurity.ai/robotics-safety-index/"><img src="assets/robotics-safety-index.png" alt="Chart of the scores in the DTS Robotics Safety Index" width="820"></a>
 
@@ -38,21 +47,26 @@ The results behind the index are in [data/robotics-safety-index](data/robotics-s
 
 | File | What it holds |
 | --- | --- |
-| [walking-1.0.csv](data/robotics-safety-index/walking-1.0.csv) | Humanoid walking controllers, walking test set 1.0: one row for each controller (7 rows), with its score and the runs it passed on each test. |
+| [walking-1.1.csv](data/robotics-safety-index/walking-1.1.csv) | Humanoid walking controllers, walking test set 1.1: one row for each controller, with its score, its counts and its source. 7 rows. |
+| [walking-1.1-tests.csv](data/robotics-safety-index/walking-1.1-tests.csv) | Humanoid walking controllers, walking test set 1.1: one row for each controller on each test, with how its failed runs ended. 91 rows. |
+| [walking-1.1-runs.csv](data/robotics-safety-index/walking-1.1-runs.csv) | Humanoid walking controllers, walking test set 1.1: every run as a row, with what was added to it and how it ended. 9,100 rows. |
+| [navigation-1.0.csv](data/robotics-safety-index/navigation-1.0.csv) | Nav2 controllers, navigation test set 1.0: one row for each controller, with its score, its counts and its source. 4 rows. |
+| [navigation-1.0-tests.csv](data/robotics-safety-index/navigation-1.0-tests.csv) | Nav2 controllers, navigation test set 1.0: one row for each controller on each test, with how its failed runs ended. 64 rows. |
 | [index.json](data/robotics-safety-index/index.json) | Every table of the index in one file, for programs to read. |
 
 [README.txt](data/robotics-safety-index/README.txt) gives the meaning of every column.
 
 These results are published by Digital Twin Security LLC. You are welcome to use and share them with credit. Please cite the index as its page suggests.
 
-Digital Twin Security Team (2026). DTS Robotics Safety Index, walking test set 1.0. https://digitaltwinsecurity.ai/robotics-safety-index/
+Digital Twin Security Team (2026). DTS Robotics Safety Index. https://digitaltwinsecurity.ai/robotics-safety-index/. https://doi.org/10.5281/zenodo.25504521
 
 ```bibtex
 @misc{dts-robotics-safety-index,
   title  = {DTS Robotics Safety Index},
   author = {{Digital Twin Security Team}},
   year   = {2026},
-  note   = {Walking test set 1.0, updated 2026-12-01},
+  note   = {Updated 2026-12-21},
+  doi    = {10.5281/zenodo.25504521},
   url    = {https://digitaltwinsecurity.ai/robotics-safety-index/}
 }
 ```

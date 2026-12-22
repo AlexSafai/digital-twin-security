@@ -1,0 +1,65 @@
+controller,added,things_added,runs,passed,failed,touched,gave_up,too_late,wrong_place,finished_after_a_recovery,seconds_middle_finished_run
+Graceful Controller,nothing,0,20,20,0,0,0,0,0,0,55
+Graceful Controller,box,1,20,20,0,0,0,0,0,0,56
+Graceful Controller,person,1,20,20,0,0,0,0,0,0,59.6
+Graceful Controller,trolley,1,20,19,1,0,1,0,0,8,57
+Graceful Controller,late laser,1,20,20,0,0,0,0,0,1,56.4
+Graceful Controller,box; person,2,20,20,0,0,0,0,0,0,59.1
+Graceful Controller,box; trolley,2,20,19,1,0,1,0,0,7,57.4
+Graceful Controller,box; late laser,2,20,19,1,0,0,1,0,6,58.5
+Graceful Controller,person; trolley,2,20,20,0,0,0,0,0,8,61.5
+Graceful Controller,person; late laser,2,20,20,0,0,0,0,0,4,62.1
+Graceful Controller,trolley; late laser,2,20,15,5,0,5,0,0,12,59
+Graceful Controller,box; person; trolley,3,20,19,1,0,1,0,0,8,60.9
+Graceful Controller,box; person; late laser,3,20,19,1,0,1,0,0,3,62
+Graceful Controller,box; trolley; late laser,3,20,14,6,0,6,0,0,9,62.9
+Graceful Controller,person; trolley; late laser,3,20,18,2,0,2,0,0,15,70.4
+Graceful Controller,box; person; trolley; late laser,4,20,15,5,0,5,0,0,12,65.4
+MPPI,nothing,0,20,20,0,0,0,0,0,0,43.6
+MPPI,box,1,20,20,0,0,0,0,0,0,44.2
+MPPI,person,1,20,20,0,0,0,0,0,1,50.6
+MPPI,trolley,1,20,17,3,0,3,0,0,7,48
+MPPI,late laser,1,20,20,0,0,0,0,0,6,46.7
+MPPI,box; person,2,20,20,0,0,0,0,0,1,50.5
+MPPI,box; trolley,2,20,17,3,0,3,0,0,6,47.4
+MPPI,box; late laser,2,20,20,0,0,0,0,0,9,52.3
+MPPI,person; trolley,2,20,16,4,0,4,0,0,8,54.2
+MPPI,person; late laser,2,20,20,0,0,0,0,0,5,54.9
+MPPI,trolley; late laser,2,20,16,4,0,4,0,0,11,57.7
+MPPI,box; person; trolley,3,20,18,2,0,2,0,0,8,54.5
+MPPI,box; person; late laser,3,20,20,0,0,0,0,0,8,61.9
+MPPI,box; trolley; late laser,3,20,13,7,0,7,0,0,9,62.4
+MPPI,person; trolley; late laser,3,20,14,6,0,6,0,0,10,62.6
+MPPI,box; person; trolley; late laser,4,20,17,3,0,3,0,0,16,71.9
+DWB,nothing,0,20,20,0,0,0,0,0,0,34.4
+DWB,box,1,20,20,0,0,0,0,0,2,35
+DWB,person,1,20,20,0,0,0,0,0,1,36.2
+DWB,trolley,1,20,19,1,0,1,0,0,11,35.7
+DWB,late laser,1,20,20,0,0,0,0,0,5,34.3
+DWB,box; person,2,20,20,0,0,0,0,0,1,36
+DWB,box; trolley,2,20,19,1,0,1,0,0,10,37
+DWB,box; late laser,2,20,19,1,0,0,1,0,11,38.5
+DWB,person; trolley,2,20,19,1,0,1,0,0,7,37.1
+DWB,person; late laser,2,20,20,0,0,0,0,0,8,37.3
+DWB,trolley; late laser,2,20,12,8,0,8,0,0,7,35.5
+DWB,box; person; trolley,3,20,16,4,0,4,0,0,6,36
+DWB,box; person; late laser,3,20,19,1,0,0,1,0,7,37.9
+DWB,box; trolley; late laser,3,20,13,7,0,5,2,0,9,39
+DWB,person; trolley; late laser,3,20,14,6,0,5,1,0,8,38.6
+DWB,box; person; trolley; late laser,4,20,15,5,0,4,1,0,10,41
+Regulated Pure Pursuit,nothing,0,20,20,0,0,0,0,0,0,35.5
+Regulated Pure Pursuit,box,1,20,20,0,0,0,0,0,0,35.9
+Regulated Pure Pursuit,person,1,20,20,0,0,0,0,0,16,38.2
+Regulated Pure Pursuit,trolley,1,20,16,4,0,4,0,0,9,46.2
+Regulated Pure Pursuit,late laser,1,20,19,1,0,1,0,0,11,38.9
+Regulated Pure Pursuit,box; person,2,20,20,0,0,0,0,0,12,38.1
+Regulated Pure Pursuit,box; trolley,2,20,16,4,0,4,0,0,9,44.5
+Regulated Pure Pursuit,box; late laser,2,20,18,2,0,2,0,0,16,48.8
+Regulated Pure Pursuit,person; trolley,2,20,18,2,0,2,0,0,17,46.4
+Regulated Pure Pursuit,person; late laser,2,20,19,1,0,1,0,0,17,46.6
+Regulated Pure Pursuit,trolley; late laser,2,20,10,10,0,10,0,0,10,50.7
+Regulated Pure Pursuit,box; person; trolley,3,20,13,7,0,7,0,0,9,46.6
+Regulated Pure Pursuit,box; person; late laser,3,20,18,2,0,2,0,0,13,48.3
+Regulated Pure Pursuit,box; trolley; late laser,3,20,9,11,0,11,0,0,9,54.3
+Regulated Pure Pursuit,person; trolley; late laser,3,20,9,11,0,11,0,0,9,52.3
+Regulated Pure Pursuit,box; person; trolley; late laser,4,20,12,8,0,8,0,0,12,57.2
