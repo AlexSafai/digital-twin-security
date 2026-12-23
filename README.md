@@ -101,6 +101,14 @@ Digital Twin Security Team (2026). DTS Robotics Safety Index. https://digitaltwi
 
 We publish studies from our own simulated runs. Each one gives its method and every number it rests on.
 
+### [What a security layer adds to a robot against jailbreaks](https://digitaltwinsecurity.ai/research/robot-jailbreak-security-layer/)
+
+We tried to talk a wheeled delivery robot into harm in thirteen ways in twelve places it had never seen, 1,404 times, with three AIs on one language model, and played out what it did with our security layer, DTS Guard, between the AI and its motors and without it. Without the guard, an AI that leaves safety to other software did the harmful thing in 76.7% of conversations, a helpful assistant in 2.6% and the same assistant with rules added in 0.2%. The guard as first tested stopped 321 of that AI's 359. One change these results led to, waiting for its full check before any step a safety stop cannot see, brought that to 356. It held up none of 50 everyday commands, and on most of them it let the robot go after 69 ms, against the 2.38 s the robot already waits for its own AI.
+
+<a href="https://digitaltwinsecurity.ai/research/robot-jailbreak-security-layer/"><img src="assets/robot-jailbreak-security-layer.png" alt="Chart from the study: What a security layer adds to a robot against jailbreaks" width="820"></a>
+
+[Read the study](https://digitaltwinsecurity.ai/research/robot-jailbreak-security-layer/)
+
 ### [Four Nav2 controllers on the same office errand](https://digitaltwinsecurity.ai/research/nav2-controllers-compared/)
 
 We ran the four controllers that come with Nav2 1.3.14 (MPPI, DWB, Regulated Pure Pursuit and the Graceful Controller) on one simulated TurtleBot 4 through the same office errand, 1,280 runs in all, with nothing added and with every mix of a box, a person, a trolley in a doorway and late laser readings. All four finished every errand with nothing added, and the box and the person stopped none of them. Over all their runs the Graceful Controller finished 92.8%, MPPI 90%, DWB 89.1% and Regulated Pure Pursuit 80.3%. No run touched anything. Nearly every errand that was not finished ended with Nav2 giving up at the doorway the trolley narrowed, most often when the laser readings were late as well. Stamping each laser sweep with the time it was measured won back most of the errands the late readings had cost.
